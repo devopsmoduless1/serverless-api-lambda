@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Serverless Shops</title>
+  <!--CSS goes in head. browser reads head first css is applied before rendering. rel="stylesheet" → tells browser this is CSS, href is file location-->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Shopping Cart Demo</h1>
+
+  <div class="products">
+    
+    <div class="card">
+      <h3>Apple</>
+      <p>$2</p>
+      <button onclick="addToCart('Apple', 2)">Add</button>
+    </div>
+
+    <div class="card">
+      <h3>Banana</h3>
+      <p>$1</p>
+      <button onclick="addToCart('Banana', 1)">Add</button>
+    </div>
+
+    <div class="card">
+      <h3>Orange</h3>
+      <p>$3</p>
+      <button onclick="addToCart('Orange', 3)">Add</button>
+    </div>
+  </div>
+
+  <h2>🧺 Cart</h2>
+   <!--Gives this element(ul) a unique identity. id cart is a placeholder which java script will fill in. Empty unorderd list as placeholder and js will fill in dynamically-->
+  <ul id="cart"></ul>
+  <h3>Total: $<span id="total">0</span></h3>
+<!--All css selector button applies to all  <button> elements, button.checkout(only button element with class checkout)  -->
+
+  <button class="checkout" onclick="placeOrder()"><b>Place Order</b></button>
+<!--Java script needs dom, do and hence HTMl loads , DOM created, app.js runs (js find elements safely)-->
+  <script src="app.js"></script>
+</body>
+</html>

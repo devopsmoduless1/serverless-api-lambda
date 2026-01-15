@@ -1,0 +1,44 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background: #5878d7;
+}
+
+h1 {
+  text-align: center;
+}
+
+.products {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+}
+
+.card {
+  background: rgb(148, 167, 216);
+  padding: 30px;
+  border-radius: 10px;
+  width: 150px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+button {
+  padding: 8px 15px;
+  border: none;
+  background: #0073bb;
+  color: white;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+button.checkout {
+  margin-top: 40px;
+  background: #28a745;
+  font-size: 17px; 
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
